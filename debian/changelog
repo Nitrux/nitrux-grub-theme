@@ -1,3 +1,9 @@
+grub2-theme-nitrux (1.2.4-1) nitrux; urgency=medium
+
+  * Rebuild.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Sat, 07 Nov 2026 16:10:00 -0500
+
 grub2-theme-nitrux (1.2.4) nitrux; urgency=medium
 
   * Update theme.txt.
